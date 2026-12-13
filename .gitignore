@@ -1,0 +1,32 @@
+# Compiled programs
+*.out
+*.o
+*.exe
+program
+
+# Debug files
+core
+core.*
+
+# Editor and system files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Executables without extensions
+MIMS
+condition_variables
+exec_example
+file_management
+fork1
+fork2
+fork_error
+fork_exec
+multiple_children
+processinfo
+producer_consumer
+race_conditions
+race_conditions2
+thread_creation_and_management
+wait_example
